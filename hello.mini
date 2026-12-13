@@ -1,0 +1,21 @@
+// My first MiniInterpreter program
+
+LET name = "Student";
+LET marks = 85;
+
+PRINT "Welcome to MiniInterpreter";
+PRINT name;
+PRINT marks;
+
+IF marks >= 40 {
+    PRINT "Result: PASS";
+} ELSE {
+    PRINT "Result: FAIL";
+}
+
+LET count = 1;
+
+WHILE count <= 3 {
+    PRINT count;
+    LET count = count + 1;
+}
