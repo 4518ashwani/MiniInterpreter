@@ -1,0 +1,2 @@
+LET x = 100;
+PRINT x;

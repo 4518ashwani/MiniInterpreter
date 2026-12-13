@@ -1,0 +1,3 @@
+
+LET age = 20
+PRINT age;

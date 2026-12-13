@@ -1,0 +1,21 @@
+// Mini Interpreter Demo
+
+LET name = "Student";
+LET marks = 85;
+
+PRINT "Welcome to Mini Interpreter";
+PRINT name;
+PRINT marks;
+
+IF marks >= 40 {
+    PRINT "Result: PASS";
+} ELSE {
+    PRINT "Result: FAIL";
+}
+
+LET x = 1;
+
+WHILE x <= 3 {
+    PRINT x;
+    LET x = x + 1;
+}
